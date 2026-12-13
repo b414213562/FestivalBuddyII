@@ -1788,7 +1788,7 @@ function DrawOptionsWin()
     CreateColorPickerWindow();
 
     local options = Turbine.UI.Control();
-    options:SetWidth(340);
+    options:SetWidth(450);
     options.tabRowHeight = 25;
     options.tabsMaximumRowWidth = 315;
     options.tabsCurrentRow = 1;
