@@ -145,6 +145,7 @@ DEFAULT_SETTINGS = {
     ["SHOWSCREEN"] = true;
     ["ESCAPE_KEY_CLOSES_WINDOWS"] = true;
     ["USE_NPC_COOLDOWN"] = true;
+    ["NPC_COOLDOWN_ONLY_WHILE_QUEST_ACTIVE"] = true;
     ["QUICK_GUIDE_REMOVE_COMPLETED"] = true;
     ["QUICK_GUIDE_CLEAR_DELAY"] = 5;
     ["QUICK_GUIDE_USE_TIMER"] = true;
@@ -489,6 +490,10 @@ DEFAULT_SETTINGS_ACCOUNT = {
 BACKROUNDABLE_QUESTS = {
     -- Anniversary
     ["BREEFIREWORKS"] = true;
+
+    -- Yule
+    ["MOVING_THEM_OFF"] = true;
+    ["A_CHARITABLE_SPIRIT"] = true;
 
     -- Farmers Faire
     ["FAT_MAYOR"] = true;

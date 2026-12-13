@@ -70,19 +70,28 @@ end
 
 function AddTimer(timerControl)
     wNpcCooldownWinParent.ListBox:AddItem(timerControl);
-    UpdateWindowHeight();
-    if (wNpcCooldownWinParent.isHudVisible) then
-        wNpcCooldownWinParent:SetVisible(true);
-        wNpcCooldownWinParent:Activate();
-    end
+    RefreshNpcCooldownWinVisibility();
 end
 
 function RemoveTimer(npcName, timerControl)
     wNpcCooldownWinParent.ActiveTimers[npcName] = nil;
     wNpcCooldownWinParent.ListBox:RemoveItem(timerControl);
+    RefreshNpcCooldownWinVisibility();
+end
+
+function RefreshNpcCooldownWinVisibility()
     UpdateWindowHeight();
     if (wNpcCooldownWinParent.ListBox:GetItemCount() == 0) then
         wNpcCooldownWinParent:SetVisible(false);
+    else
+        local hasActiveQuest =
+            SETTINGS.IN_PROGRESS_QUESTS[_NPC_CHAINS.MOVE] or
+            SETTINGS.IN_PROGRESS_QUESTS[_NPC_CHAINS.CHARITABLE];
+
+        if (wNpcCooldownWinParent.isHudVisible and hasActiveQuest) then
+            wNpcCooldownWinParent:SetVisible(true);
+            wNpcCooldownWinParent:Activate();
+        end
     end
 end
 

@@ -180,6 +180,7 @@ function FilterNewQuests(cMessage)
 
         if (isQuestBackgroundable or hasQuestTargets) then
             SETTINGS.IN_PROGRESS_QUESTS[questKey] = festivalKey;
+            RefreshNpcCooldownWinVisibility();
         end
     end
 
@@ -208,6 +209,7 @@ function CheckForInProgressThatIsCompletedOrFailed(cMessage)
         local findResult = string.find(cMessage, questToCheck, starting_character, use_plain_text_find);
         if (findResult) then
             SETTINGS.IN_PROGRESS_QUESTS[questKey] = nil;
+            RefreshNpcCooldownWinVisibility();
         end
     end
 end

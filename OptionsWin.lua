@@ -61,6 +61,18 @@ function DrawNpcCooldownOptions(options, optionsY)
     useNpcCooldown.CheckedChanged = function(sender, args)
         SETTINGS.USE_NPC_COOLDOWN = useNpcCooldown:IsChecked();
     end
+    y = y + 30;
+
+    local npcCooldownOnlyWhileQuestActive = Turbine.UI.Lotro.CheckBox();
+    npcCooldownOnlyWhileQuestActive:SetParent(drawNpcCooldownOptionsControl);
+    npcCooldownOnlyWhileQuestActive:SetText(GetString(_LANG.OPTIONS.NPC_COOLDOWN_ONLY_WHILE_QUEST_ACTIVE));
+    npcCooldownOnlyWhileQuestActive:SetSize(drawNpcCooldownOptionsControl:GetWidth(), 40);
+    npcCooldownOnlyWhileQuestActive:SetPosition(indent, y);
+    npcCooldownOnlyWhileQuestActive:SetChecked(SETTINGS.NPC_COOLDOWN_ONLY_WHILE_QUEST_ACTIVE);
+    npcCooldownOnlyWhileQuestActive.CheckedChanged = function(sender, args)
+        SETTINGS.NPC_COOLDOWN_ONLY_WHILE_QUEST_ACTIVE = npcCooldownOnlyWhileQuestActive:IsChecked();
+        RefreshNpcCooldownWinVisibility();
+    end
     y = y + 50;
 
     drawNpcCooldownOptionsControl:SetHeight(y);
@@ -1776,7 +1788,7 @@ function DrawOptionsWin()
     CreateColorPickerWindow();
 
     local options = Turbine.UI.Control();
-    options:SetWidth(500);
+    options:SetWidth(340);
     options.tabRowHeight = 25;
     options.tabsMaximumRowWidth = 315;
     options.tabsCurrentRow = 1;

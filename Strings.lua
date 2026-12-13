@@ -1133,6 +1133,9 @@ _LANG = {
         };
 
         ["USE_NPC_COOLDOWN"] = { ["ENGLISH"] = "Use NPC Cooldown Window"; };
+        ["NPC_COOLDOWN_ONLY_WHILE_QUEST_ACTIVE"] = {
+            ["ENGLISH"] = "Only show NPC Cooldown Window while associated quests are active";
+        };
 
         ["WHAT_IS_LOCAL_TIME_OFFSET"] = {
             ["ENGLISH"] = "What is your local time difference from server time?";
