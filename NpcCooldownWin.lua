@@ -88,9 +88,15 @@ function RefreshNpcCooldownWinVisibility()
             SETTINGS.IN_PROGRESS_QUESTS[_NPC_CHAINS.MOVE] or
             SETTINGS.IN_PROGRESS_QUESTS[_NPC_CHAINS.CHARITABLE];
 
-        if (wNpcCooldownWinParent.isHudVisible and hasActiveQuest) then
+        local isHudVisible = wNpcCooldownWinParent.isHudVisible;
+        local showWindow = not SETTINGS.NPC_COOLDOWN_ONLY_WHILE_QUEST_ACTIVE or hasActiveQuest;
+        local windowShouldBeVisible = isHudVisible and showWindow;
+
+        if (windowShouldBeVisible) then
             wNpcCooldownWinParent:SetVisible(true);
             wNpcCooldownWinParent:Activate();
+        else
+            wNpcCooldownWinParent:SetVisible(false);
         end
     end
 end
