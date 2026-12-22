@@ -659,18 +659,23 @@ _LANG = {
         ["YULE_NPC_COOLDOWN_LABELS"] = {
             ["BARRETT"] = {
                 ["ENGLISH"] = "Barrett Nowell\n  (next to Mara Sandydowns)";
+                ["GERMAN"] = "Benno Niebrunn\n  (neben Mara Sandhöhen)";
             };
             ["TED"] = {
                 ["ENGLISH"] = "Ted Ives\n  (midway between Ona Kay and Daley Utteridge)";
+                ["GERMAN"] = "Theo Iwo\n  (zwischen Ona Kay und Dagobert Außenrutsch)";
             };
             ["REGINA"] = {
                 ["ENGLISH"] = "Regina Judson\n  (midway between Daley Utteridge and the Theatre)";
+                ["GERMAN"] = "Regina Iudsen\n  (zwischen Dagobert Außenrutsch und dem Theater)";
             };
             ["JACK"] = {
                 ["ENGLISH"] = "Jack Judson\n  (next to Theatre entrance)";
+                ["GERMAN"] = "Jakob Iudsen\n  (links vom Theater-Eingang)";
             };
             ["BILL"] = {
                 ["ENGLISH"] = "Bill Hyde\n  (next to final Biggest Stomach table)";
+                ["GERMAN"] = "Willi Heide\n  (gegenüber des letzten Essenstischs)";
             };
 
         };
@@ -1135,6 +1140,7 @@ _LANG = {
         ["USE_NPC_COOLDOWN"] = { ["ENGLISH"] = "Use NPC Cooldown Window"; };
         ["NPC_COOLDOWN_ONLY_WHILE_QUEST_ACTIVE"] = {
             ["ENGLISH"] = "Only show NPC Cooldown Window while associated quests are active";
+            ["GERMAN"] = "Zeige das NPC-Cooldown Fenster nur, wenn eine passende Aufgabe aktiv ist";
         };
 
         ["WHAT_IS_LOCAL_TIME_OFFSET"] = {
