@@ -9,7 +9,7 @@ _G.CubePlugins.FestivalBuddyII._QUICK_GUIDE_CREDITS[ILAA][DEFAULT_QUICK_GUIDE] =
 _G.CubePlugins.FestivalBuddyII._QUICK_GUIDE_CREDITS[ILAA][ALTERNATIVE_NO_PRESTACKING] = "\nQuickguide is based on Mandravval's thoughts.\nPorts and prestacking was intentionally avoided.\nrequires 12 quest and 11 inventory slots.";
 
 QG_ILAA = _G.CubePlugins.FestivalBuddyII._QUICK_GUIDE[ILAA][DEFAULT_QUICK_GUIDE];
-SetQuickGuideDisplay(QG_ILAA, QG_ILAA_INDEX.A_BIT_OF_WHITE_PICKUP, function() return string.format("In %s, take %s from %s", HighlightLocation("Thorin's Hall Inn"), HighlightQuest("A Bit of White"), HighlightNpc("Ale Association Tavern Keep")); end, nil, "Do cool stuff!");
+SetQuickGuideDisplay(QG_ILAA, QG_ILAA_INDEX.A_BIT_OF_WHITE_PICKUP, function() return string.format("In %s, take %s from %s", HighlightLocation("Thorin's Hall Inn"), HighlightQuest("A Bit of White"), HighlightNpc("Ale Association Tavern Keep")); end);
 SetQuickGuideDisplay(QG_ILAA, QG_ILAA_INDEX.A_CONVOLUTED_WINE_PICKUP, function() return string.format("Take %s", HighlightQuest("A Convoluted Wine")); end);
 SetQuickGuideDisplay(QG_ILAA, QG_ILAA_INDEX.A_DARK_PRANK_PICKUP, function() return string.format("Take %s", HighlightQuest("A Dark Prank")); end);
 SetQuickGuideDisplay(QG_ILAA, QG_ILAA_INDEX.A_DIFFERENT_REMINDER_OF_RIVENDELL_PICKUP, function() return string.format("Take %s", HighlightQuest("A Different Reminder of Rivendell")); end);
