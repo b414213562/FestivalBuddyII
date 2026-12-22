@@ -1137,7 +1137,10 @@ _LANG = {
             ["GERMAN"] = "Wahrscheinliches Fest automatisch auswählen";
         };
 
-        ["USE_NPC_COOLDOWN"] = { ["ENGLISH"] = "Use NPC Cooldown Window"; };
+        ["USE_NPC_COOLDOWN"] = {
+            ["ENGLISH"] = "Use NPC Cooldown Window";
+            ["GERMAN"] = "Benutze NPC Cooldown Fenster";
+        };
         ["NPC_COOLDOWN_ONLY_WHILE_QUEST_ACTIVE"] = {
             ["ENGLISH"] = "Only show NPC Cooldown Window while associated quests are active";
             ["GERMAN"] = "Zeige das NPC-Cooldown Fenster nur, wenn eine passende Aufgabe aktiv ist";
