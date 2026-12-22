@@ -1,0 +1,22 @@
+Festival Buddy II version v2.5.2 is now available at [URL='https://www.lotrointerface.com/downloads/info1218-FestivalBuddyII.html']lotrointerface.com[/URL].
+
+Yule: Added option to suppress NPC Timer window unless quests are active and updated barter items. Quick Guides: Added an alternate guide for Inn League / Ale Association.
+
+Version 2.5.2 release notes:
+
+Festivals:
+[list]
+    [*] Yule:
+    [list]
+        [*] Updated barter items to 2026.
+        [*] Added option to only show NPC cooldown window while those quests are active.
+    [/list]
+[/list]
+
+Quick Guides:
+[list]
+    [*] Inn League / Ale Association:
+    [list]
+        [*] Incorporated Talyrion's no-prestacking quick guide. (Guides you to pick up all drinks you'll need during the guide.)
+    [/list]
+[/list]

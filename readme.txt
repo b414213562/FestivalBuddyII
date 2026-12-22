@@ -1,9 +1,9 @@
 v2.5.2 changes:
     Festivals:
-    Quick Guides:
         Yule:
             Updated barter items to 2026.
             Added option to only show NPC cooldown window while those quests are active.
+    Quick Guides:
         Inn League / Ale Association:
             Incorporated Talyrion's no-prestacking quick guide. (Guides you to pick up all drinks you'll need during the guide.)
 
