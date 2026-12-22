@@ -9,7 +9,8 @@ _G.CubePlugins.FestivalBuddyII._QUICK_GUIDE_CREDITS[ILAA][DEFAULT_QUICK_GUIDE] =
 _G.CubePlugins.FestivalBuddyII._QUICK_GUIDE_CREDITS[ILAA][ALTERNATIVE_NO_PRESTACKING] = "\nDieser Leitfaden basiert auf Gedanken von Mandraval\nEs wurde versucht, auf Ports zu verzichten und keine vorherigen Einkäufe zu benötigen.\n12 Aufgabenplätze\n11 Inventarplätze\nmüssen verfügbar sein";
 
 _G.CubePlugins.FestivalBuddyII._QUICK_GUIDE_CREDIT_HEIGHTS[ILAA] = {};
-_G.CubePlugins.FestivalBuddyII._QUICK_GUIDE_CREDIT_HEIGHTS[ILAA][DEFAULT_QUICK_GUIDE] = 300;
+_G.CubePlugins.FestivalBuddyII._QUICK_GUIDE_CREDIT_HEIGHTS[ILAA][DEFAULT_QUICK_GUIDE] = 120;
+_G.CubePlugins.FestivalBuddyII._QUICK_GUIDE_CREDIT_HEIGHTS[ILAA][ALTERNATIVE_NO_PRESTACKING] = 120;
 
 QG_ILAA = _G.CubePlugins.FestivalBuddyII._QUICK_GUIDE[ILAA][DEFAULT_QUICK_GUIDE];
 SetQuickGuideDisplay(QG_ILAA, QG_ILAA_INDEX.A_BIT_OF_WHITE_PICKUP, function() return string.format("In %s, nimm %s von %s an", HighlightLocation("Gasthaus von Thorins Halle"), HighlightQuest("Ein wenig Weiß"), HighlightNpc("Gastwirt der Bier-Genossenschaft")); end);
