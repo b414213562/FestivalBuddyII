@@ -66,7 +66,7 @@ function DrawNpcCooldownOptions(options, optionsY)
     local npcCooldownOnlyWhileQuestActive = Turbine.UI.Lotro.CheckBox();
     npcCooldownOnlyWhileQuestActive:SetParent(drawNpcCooldownOptionsControl);
     npcCooldownOnlyWhileQuestActive:SetText(GetString(_LANG.OPTIONS.NPC_COOLDOWN_ONLY_WHILE_QUEST_ACTIVE));
-    npcCooldownOnlyWhileQuestActive:SetSize(250, 40);
+    npcCooldownOnlyWhileQuestActive:SetSize(350, 40);
     npcCooldownOnlyWhileQuestActive:SetPosition(indent, y);
     npcCooldownOnlyWhileQuestActive:SetChecked(SETTINGS.NPC_COOLDOWN_ONLY_WHILE_QUEST_ACTIVE);
     npcCooldownOnlyWhileQuestActive.CheckedChanged = function(sender, args)
