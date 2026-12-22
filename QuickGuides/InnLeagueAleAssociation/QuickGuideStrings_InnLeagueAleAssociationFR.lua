@@ -1,6 +1,7 @@
 
 _G.CubePlugins.FestivalBuddyII._QUICK_GUIDES[ILAA] = {
     [DEFAULT_QUICK_GUIDE] = "LRH Hunter-enabled";
+    [ALTERNATIVE_NO_PRESTACKING] = "Spontaneous";
 };
 
 _G.CubePlugins.FestivalBuddyII._QUICK_GUIDE_CREDITS[ILAA] = {};
